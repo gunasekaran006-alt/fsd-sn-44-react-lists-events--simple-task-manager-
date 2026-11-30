@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import TaskList from './assets/components/TaskList';
+import TaskList from './components/TaskList';
 
 function App() {
   const [tasks, setTasks] = useState([
